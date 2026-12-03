@@ -2,12 +2,14 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "SubgroupDedekind.parity_split",
-    "SubgroupDedekind.index_neg_one",
+    "SubgroupDedekind.maillet_factorization",
+    "SubgroupDedekind.maillet_dets",
     "SubgroupDedekind.cot_dedekind",
     "SubgroupDedekind.dedekindSum_order_three",
-    "SubgroupDedekind.dedekindSum_one",
-    "SubgroupDedekind.louboutin_order_three"
+    "SubgroupDedekind.louboutin_order_three",
+    "SubgroupDedekind.parity_split",
+    "SubgroupDedekind.gaussSum_quadratic_sq",
+    "SubgroupDedekind.gaussSum_mul_star"
   ],
   "definition_names": [],
   "permitted_axioms": [
