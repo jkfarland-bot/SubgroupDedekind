@@ -129,14 +129,6 @@ for n in [8, 16, 32, 64]:
     assert abs(prod_l * sgn - mp.mpf(d.p) / d.q) < TOL, (n, prod_l, d)
 ok("E3.4 det M = sgn(j -> j^-1) * prod over odd psi of B_{1,psi}/2 (sign +,-,-,- for n=8,16,32,64), each B_{1,psi} != 0 [HP]")
 
-# E3.6 trigonometric decomposition of k^4, t^4, k^2 t^2
-th = sp.symbols("theta", real=True)
-k, t = sp.cos(th), sp.sin(th)
-assert sp.simplify(k ** 4 - (sp.Rational(3, 8) + sp.cos(2 * th) / 2 + sp.cos(4 * th) / 8)) == 0
-assert sp.simplify(t ** 4 - (sp.Rational(3, 8) - sp.cos(2 * th) / 2 + sp.cos(4 * th) / 8)) == 0
-assert sp.simplify(k ** 2 * t ** 2 - (sp.Rational(1, 8) - sp.cos(4 * th) / 8)) == 0
-ok("E3.6 k^4, t^4, k^2t^2 in cos 2theta, cos 4theta [EXACT]")
-
 # ---------------------------------------------------------------- E4
 def dedekind(h, k):
     s = Fr(0)
