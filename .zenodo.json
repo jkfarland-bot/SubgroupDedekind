@@ -1,0 +1,47 @@
+{
+  "title": "SubgroupDedekind: a Lean 4 formalization of the cotangent formula for Dedekind sums and of N(H_3, p) = -1",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Farland, Joseph S.",
+      "orcid": "0009-0007-6809-804X"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Dedekind sums",
+    "cotangent sums",
+    "subgroups",
+    "mean square of L(1, chi)",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
+  "communities": [
+    {
+      "identifier": "lean-number-theory"
+    }
+  ],
+  "description": "<p>Lean 4 / Mathlib formalization of the cotangent formula for Dedekind sums and N(H_3, p) = -1, from J. S. Farland's series on mean values of L(1, chi) over characters of fixed order.</p><p>Lean 4 / Mathlib formalization of the finite steps by which the author&#x27;s averaging paper writes mean squares of L(1, χ) over subgroups in Dedekind form. The definitions sawtooth, dedekindSum and subgroupSum are copied unchanged from [DedekindSubgroups-lean](https://github.com/jkfarland-bot/DedekindSubgroups-lean).</p><ul><li>parity_split: for m = 2n, (1/n) ∑_{l&lt;n} ζ_m^{(2l+1)i} is 1 if m ∣ i, -1 if m ∣ i - n, and 0 otherwise.</li><li>index_neg_one: for H of odd order d and index m = 2n in a cyclic group of order md, the index md/2 of -1 is n modulo m.</li><li>cot_dedekind: ∑_{a=1}^{k-1} cot(πa/k) cot(πah/k) = 4k s(h, k) for every k ≥ 1 and h prime to k.</li><li>dedekindSum_order_three: if k ∣ h² + h + 1, then s(h, k) = (k - 1)/(12k), for every k ≥ 1.</li><li>dedekindSum_one: s(1, k) = (k - 1)(k - 2)/(12k).</li><li>louboutin_order_three: for a prime p and the subgroup H₃ of order 3 of (ℤ/pℤ)ˣ, N(H₃, p) = 12 S(H₃, p) - p = -1.</li></ul><p>The statements are in Challenge.lean. Lean's comparator checks them against the proofs, with the definition bodies compared, and the proofs are replayed in the Lean, nanoda and con-ron kernels. No sorry, no native_decide; standard axioms only. The changes in each version are described in the release notes on GitHub: <a href=\"https://github.com/jkfarland-bot/SubgroupDedekind/releases\">github.com/jkfarland-bot/SubgroupDedekind/releases</a>.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jkfarland-bot/SubgroupDedekind",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23424615",
+      "relation": "continues",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23801226",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "AI assistance: the Lean code in this record was drafted and repaired by Claude (Anthropic), an AI model, from the author's statements and proofs, and compiled with lake. Every proof is checked by the Lean kernel, and Comparator replays the solution against the statement file under the Lean, NanoDa and con-ron kernels. The author, Joseph S. Farland, chose the scope, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization."
+}
