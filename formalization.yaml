@@ -30,7 +30,8 @@ sources:
     authors:
       - "Joseph S. Farland"
     type: "paper"
-    location: "Preprint, Zenodo, 2026 (DOI to be added at v1.0.1)"
+    identifier: "https://doi.org/10.5281/zenodo.24808749"
+    location: "Preprint, Zenodo, 2026 (v1.0: doi:10.5281/zenodo.24808750)"
     relationship: "formalizes"
     note: >-
       The companion paper of this repository, by the same author. It states every compared theorem
