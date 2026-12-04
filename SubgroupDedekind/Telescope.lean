@@ -45,7 +45,7 @@ theorem gaussSum_pow_two_pow' {F R : Type*} [Field F] [Fintype F] [DecidableEq F
     rw [prod_congr rfl e3, show m + 1 - 1 - 0 = m by omega]
     ring
 
-/-- **Gauss-sum telescoping at exact order `2^a`** (Paper VII, Theorem levelphase, finite part). -/
+/-- **Gauss-sum telescoping at exact order `2^a`**. -/
 theorem gaussSum_telescope' {F R : Type*} [Field F] [Fintype F] [DecidableEq F] [CommRing R] [IsDomain R]
     (χ : MulChar F R) {a : ℕ} (ha : 1 ≤ a) (hord : orderOf χ = 2 ^ a)
     (ψ : AddChar F R) :
@@ -91,7 +91,7 @@ end Telescope
 section Cross
 
 
-/-- **The cross-term identity** (Paper VII, §5.1, algebraic step). For distinct characters
+/-- **The cross-term identity**. For distinct characters
 `χ ≠ χ'` into `ℂ`: `τ(χ) · conj τ(χ') = χ'(-1) J(χ, χ̄') τ(χ χ̄')`. -/
 theorem gaussSum_mul_star' {F : Type*} [Field F] [Fintype F] {χ χ' : MulChar F ℂ} (h : χ ≠ χ') (ψ : AddChar F ℂ) :
     gaussSum χ ψ * star (gaussSum χ' ψ) =

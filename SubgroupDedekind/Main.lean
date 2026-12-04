@@ -56,7 +56,7 @@ lemma dedekind_term {k h a : ℕ} (hk : 0 < k) (hcop : Nat.Coprime h k) (ha : a 
     field_simp
     ring
 
-/-- **The cotangent formula** (averaging paper, Proposition dedekind):
+/-- **The cotangent formula**:
 `∑_{a=1}^{k-1} cot(πa/k) cot(πah/k) = 4k s(h,k)` for `h` prime to `k`. -/
 theorem cot_dedekind' {k h : ℕ} (hk : 0 < k) (hcop : Nat.Coprime h k) :
     ∑ a ∈ Ico 1 k, Real.cot (π * a / k) * Real.cot (π * a * h / k) = 4 * k * (dedekindSum h k : ℝ) := by

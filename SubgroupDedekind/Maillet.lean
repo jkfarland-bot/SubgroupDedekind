@@ -24,7 +24,7 @@ lemma det_maillet {n : ℕ} (hn : 0 < n) :
   congr 1
   exact ((Int.castRingHom ℚ).map_det (mailletInt n)).symm
 
-/-- **The Maillet determinants** (Paper VII, Lemma conjind, levels 4 to 64). With
+/-- **The Maillet determinants**. With
 `S = {j mod n : j ≡ 1 (mod 4)}` and `M = (⟨jt/n⟩ - 1/2)_{t,j ∈ S}`:
 `det M = -1/4, 1/8, -1/16, -1/32, -17/64` for `n = 4, 8, 16, 32, 64`. -/
 theorem maillet_dets' :

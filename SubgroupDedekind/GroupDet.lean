@@ -456,9 +456,11 @@ lemma sign_invPerm (b : ℕ) :
     congr 1; omega
   · rw [card_fixed_invPerm b hb]
 
-/-- **The Maillet determinant at every level `2^a`** (Paper VII, Lemma conjind, with the sign).
+/-- **The Maillet determinant at every level `2^a`**.
 For `n = 2^{b+2}`, `det M = (-1)^{(n/4 - 2)/2} ∏_{ψ odd} B_{1,ψ}/2`, the product over the odd
-characters `ψ` modulo `n`. -/
+characters `ψ` modulo `n`. The factorization is classical (Carlitz and Olson, Metsänkylä,
+Tateyama, Wang, Okada, Girstmair; see the companion paper), here in a centred form for the set of
+representatives `S = {j ≡ 1 (mod 4)}`. -/
 theorem maillet_factorization' (b : ℕ) :
     ((maillet (2 ^ (b + 2))).det : ℂ) = (-1) ^ ((2 ^ b - 2) / 2) *
       ∏ ψ ∈ univ.filter (fun ψ : MulChar (ZMod (2 ^ (b + 2))) ℂ => ψ (-1) = -1), bernoulliOne ψ / 2 := by

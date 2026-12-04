@@ -26,7 +26,7 @@ lemma cexp_two_pi_div_eq_one_iff {n : ℕ} (hn : 0 < n) (i : ℤ) :
   · rintro ⟨t, rfl⟩
     exact ⟨t, by push_cast; field_simp⟩
 
-/-- **Parity-split orthogonality** (averaging paper, Proposition dedekind, finite step). Let `m = 2n`.
+/-- **Parity-split orthogonality**. Let `m = 2n`.
 Summing `ζ_m^{j i}` over the odd residues `j = 2l + 1` modulo `m` and dividing by `n = m/2` gives
 `1` if `m ∣ i`, `-1` if `m ∣ i - n`, and `0` otherwise. With `i` the index of `a/b` modulo the
 subgroup `H` of index `m` (so that `-1` has index `n`, see `index_neg_one`), this is
