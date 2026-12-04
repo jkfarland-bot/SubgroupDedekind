@@ -7,7 +7,7 @@ public import SubgroupDedekind.Maillet
 /-! # The Maillet determinant at every level `2^a`
 
 `det M = sgn · ∏_{ψ odd} B_{1,ψ}/2`, the product over the odd characters modulo `n = 2^a`, with
-`sgn = (-1)^{(n/4 - 2)/2}`. -/
+`sgn = (-1)^{e(n)}`, where `e(n) = 0` for `n = 4, 8` and `e(n) = n/8 - 1` for `n ≥ 16`. -/
 
 open Finset
 
@@ -457,8 +457,9 @@ lemma sign_invPerm (b : ℕ) :
   · rw [card_fixed_invPerm b hb]
 
 /-- **The Maillet determinant at every level `2^a`**.
-For `n = 2^{b+2}`, `det M = (-1)^{(n/4 - 2)/2} ∏_{ψ odd} B_{1,ψ}/2`, the product over the odd
-characters `ψ` modulo `n`. The factorization is classical (Carlitz and Olson, Metsänkylä,
+For `n = 2^{b+2}`, `det M = (-1)^{(2^b - 2)/2} ∏_{ψ odd} B_{1,ψ}/2`, the product over the odd
+characters `ψ` modulo `n`, with truncated (natural-number) subtraction and division in the
+exponent: it is `0` for `n = 4, 8` and `n/8 - 1` for `n ≥ 16`. The factorization is classical (Carlitz and Olson, Metsänkylä,
 Tateyama, Wang, Okada, Girstmair; see the companion paper), here in a centred form for the set of
 representatives `S = {j ≡ 1 (mod 4)}`. -/
 theorem maillet_factorization' (b : ℕ) :
